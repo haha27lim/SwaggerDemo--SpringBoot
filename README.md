@@ -21,13 +21,18 @@ This is a community-based project, not maintained by the Spring Framework Contri
 
 The springdoc-openapi dependency provides integration between spring-boot and swagger-UI.
 
+Add the below dependency to Spring Boot Maven project pom.xml:
+# Adding springdoc-openapi Maven dependency
+
+The springdoc-openapi dependency provides integration between spring-boot and swagger-UI.
+
 Add the below dependency to Spring Boot Maven project:
-<!-- https://mvnrepository.com/artifact/org.springdoc/springdoc-openapi-starter-webmvc-ui -->
-<dependency>
+```xml
+`<dependency>
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
     <version>3.0.1</version>
-</dependency>
+</dependency>`
 
 Next, run the Spring boot application and access the Swagger UI in the browser using the below URL:
 http://localhost:8080/swagger-ui/index.html
