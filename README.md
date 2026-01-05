@@ -1,9 +1,10 @@
 # Spring Boot REST API Documentation using SpringDoc OpenAPI
 
-# SpringDoc OpenAPI Library Overview
-The springdoc-openapi java library helps to automate the generation of API documentation using spring boot projects. 
+## SpringDoc OpenAPI Library Overview
 
-The springdoc-openapi java library provides integration between spring-boot and swagger-UI.
+**springdoc-openapi** is a Java library that automates the generation of REST API documentation for Spring Boot applications.
+
+The springdoc-openapi java library provides integration between **Spring Boot** and **Swagger UI**.
 
 The springdoc-openapi java library automatically generates documentation in JSON/YAML and HTML format APIs. 
 
@@ -17,25 +18,20 @@ This library supports:
 
 This is a community-based project, not maintained by the Spring Framework Contributors.
 
-# Adding springdoc-openapi Maven dependency
+## Maven Dependency Configuration
 
-The springdoc-openapi dependency provides integration between spring-boot and swagger-UI.
+This project uses **springdoc-openapi-starter-webmvc-ui** to enable Swagger UI support.
 
-Add the below dependency to Spring Boot Maven project pom.xml:
-# Adding springdoc-openapi Maven dependency
-
-The springdoc-openapi dependency provides integration between spring-boot and swagger-UI.
-
-Add the below dependency to Spring Boot Maven project:
-```xml
+Add the below dependency to Spring Boot Maven project `pom.xml`:
+<!-- Maven dependency for SpringDoc OpenAPI -->
 <dependency>
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
     <version>3.0.1</version>
 </dependency>
-```xml
 
-Next, run the Spring boot application and access the Swagger UI in the browser using the below URL:
+
+# Next, run the Spring boot application and access the Swagger UI in the browser using the below URL:
 http://localhost:8080/swagger-ui/index.html
 
 # Finally run the Spring boot application and access the REST API documentation using below swagger URL:
