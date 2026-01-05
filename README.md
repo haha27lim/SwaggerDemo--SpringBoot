@@ -28,11 +28,12 @@ The springdoc-openapi dependency provides integration between spring-boot and sw
 
 Add the below dependency to Spring Boot Maven project:
 ```xml
-`<dependency>
+<dependency>
     <groupId>org.springdoc</groupId>
     <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
     <version>3.0.1</version>
-</dependency>`
+</dependency>
+```xml
 
 Next, run the Spring boot application and access the Swagger UI in the browser using the below URL:
 http://localhost:8080/swagger-ui/index.html
